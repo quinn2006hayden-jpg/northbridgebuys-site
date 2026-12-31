@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sell Your House As-Is in Cleveland | Northbridge Capital</title>
+    <title>Sell Your House As-Is | Northbridge Capital</title>
     <meta
       name="description"
-      content="Cleveland, Ohio homeowners can request a straightforward, no-obligation as-is cash offer from Northbridge Capital."
+      content="Homeowners in 16 U.S. markets, including Cleveland, Detroit, Chicago, Philadelphia, and Baltimore, can request a straightforward, no-obligation as-is cash offer from Northbridge Capital."
     />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -175,11 +175,17 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <h1>Cleveland Homeowners: Sell Your House As-Is Without Repairs or Agent Commissions</h1>
+            <h1>Sell Your House As-Is Without Repairs or Agent Commissions</h1>
             <p class="lead">
-              Northbridge Capital buys houses in Cleveland, Ohio for cash. If you own a home in
-              Cleveland and want a straightforward sale, share a few details about the property. We
-              will review the numbers and follow up with a clear, no-obligation conversation.
+              Northbridge Capital buys houses for cash in 16 markets across the U.S. If you own a home
+              in one of our markets and want a straightforward sale, share a few details about the
+              property. We will review the numbers and follow up with a clear, no-obligation
+              conversation.
+            </p>
+            <p id="markets-summary">
+              We buy homes in Cleveland, Detroit, Columbus, Philadelphia, Chicago, Cincinnati,
+              Baltimore, Norfolk, Indianapolis, Milwaukee, Kansas City, Syracuse, Buffalo,
+              Pittsburgh, Baton Rouge, and Hartford.
             </p>
             <ul class="key-points">
               <li>No repairs, cleaning, or staging required</li>
@@ -189,7 +195,7 @@
             </ul>
             <p class="honest-note">
               <strong>Honest note:</strong> Selling for cash as-is typically nets less than listing a
-              move-in-ready home on the open market with an agent. It is best suited for Cleveland
+              move-in-ready home on the open market with an agent. It is best suited for
               owners who value speed, certainty, or avoiding repairs. Any offer we make may be below
               market value.
             </p>
@@ -198,7 +204,7 @@
           <div class="form-card" id="offer-form">
             <h2>Get a No-Obligation Offer</h2>
             <p class="form-sub">
-              Tell us about your Cleveland-area property. We will review your details and follow up
+              Tell us about your property. We will review your details and follow up
               by email.
             </p>
             <form
@@ -234,16 +240,51 @@
 
               <div class="field">
                 <label for="propertyAddress">
-                  Property Address <span class="req">*</span>
+                  Property Street Address <span class="req">*</span>
                 </label>
                 <input
                   id="propertyAddress"
                   name="property_address"
                   type="text"
                   required
-                  autocomplete="street-address"
-                  placeholder="123 Main St, Cleveland, OH 44113"
+                  maxlength="180"
+                  autocomplete="address-line1"
+                  placeholder="123 Main St"
                 />
+              </div>
+
+              <div class="field">
+                <label for="propertyCity">
+                  Property City and State <span class="req">*</span>
+                </label>
+                <input
+                  id="propertyCity"
+                  name="property_city"
+                  type="text"
+                  required
+                  maxlength="55"
+                  list="marketCities"
+                  autocomplete="off"
+                  placeholder="Choose a city or enter your city and state"
+                />
+                <datalist id="marketCities">
+                  <option value="Cleveland, OH"></option>
+                  <option value="Detroit, MI"></option>
+                  <option value="Columbus, OH"></option>
+                  <option value="Philadelphia, PA"></option>
+                  <option value="Chicago, IL"></option>
+                  <option value="Cincinnati, OH"></option>
+                  <option value="Baltimore, MD"></option>
+                  <option value="Norfolk, VA"></option>
+                  <option value="Indianapolis, IN"></option>
+                  <option value="Milwaukee, WI"></option>
+                  <option value="Kansas City, MO"></option>
+                  <option value="Syracuse, NY"></option>
+                  <option value="Buffalo, NY"></option>
+                  <option value="Pittsburgh, PA"></option>
+                  <option value="Baton Rouge, LA"></option>
+                  <option value="Hartford, CT"></option>
+                </datalist>
               </div>
 
               <div class="field-row">
@@ -395,6 +436,6 @@
         </div>
       </div>
     </footer>
-    <script src="/script.js" defer></script>
+    <script src="/script.js?v=all-markets" defer></script>
   </body>
 </html>

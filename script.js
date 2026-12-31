@@ -10,7 +10,7 @@
     statusEl.className = "form-status";
     statusEl.textContent = "";
 
-    const requiredIds = ["fullName", "propertyAddress", "phone", "email", "timeline"];
+    const requiredIds = ["fullName", "propertyAddress", "propertyCity", "phone", "email", "timeline"];
     for (const id of requiredIds) {
       const el = document.getElementById(id);
       if (!el || !el.value.trim()) {
@@ -30,7 +30,25 @@
     }
 
     try {
+      const city = document.getElementById("propertyCity");
+      if (!/^\S.*(?:\s+|,\s*)\S+$/.test(city.value.trim())) {
+        statusEl.className = "form-status error";
+        statusEl.textContent = "Please enter the property's city and state, for example Detroit, MI.";
+        city.focus();
+        return;
+      }
+
       const formData = new FormData(form);
+      const address = String(formData.get("property_address") || "").trim();
+      const fullAddress = address + ", " + city.value.trim();
+      if (fullAddress.length > 240) {
+        statusEl.className = "form-status error";
+        statusEl.textContent = "Please shorten the property address and city.";
+        document.getElementById("propertyAddress").focus();
+        return;
+      }
+      formData.set("property_address", fullAddress);
+      formData.delete("property_city");
       const resp = await fetch(leadEndpoint, {
         method: "POST",
         body: formData,
