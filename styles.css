@@ -197,6 +197,7 @@ label {
 input[type="text"],
 input[type="email"],
 input[type="tel"],
+input[type="number"],
 select,
 textarea {
   width: 100%;
@@ -235,6 +236,22 @@ input:focus, select:focus, textarea:focus {
 
 .form-status.error { color: #b91c1c; }
 .form-status.ok { color: var(--primary); font-weight: 600; }
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+legend {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.choices {
+  display: grid;
+  gap: 6px;
+}
 
 .steps {
   background: var(--surface);

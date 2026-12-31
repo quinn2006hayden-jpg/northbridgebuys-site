@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cash Buyer Sign-Up | Northbridge Capital</title>
+    <meta
+      name="description"
+      content="Join the Northbridge Capital cash buyer list for Cleveland investment properties that match your criteria."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta property="og:title" content="Northbridge Capital" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">Northbridge Capital</a>
+        <nav aria-label="Primary">
+          <a href="/">Sell Your House</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="#buyer-form" class="btn btn-sm">Join Buyer List</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Buy investment properties in Cleveland</h1>
+            <p class="lead">
+              Tell Northbridge Capital what you buy. When we have a property that matches your
+              criteria, we'll email you the details.
+            </p>
+            <ul class="key-points">
+              <li>Choose the neighbourhoods and ZIP codes you want</li>
+              <li>Set your own price range and renovation level</li>
+              <li>Unsubscribe at any time</li>
+            </ul>
+            <p class="honest-note">
+              Northbridge Capital is a real estate investment and wholesaling business. We may buy
+              properties directly or assign our purchase contracts for a fee. Signing up does not
+              guarantee any deals or obligate you to buy.
+            </p>
+          </div>
+          <div class="form-card" id="buyer-form">
+            <h2>Join our cash buyer list</h2>
+            <p class="form-sub">
+              Share your buying criteria. We will email you when a matching property is available.
+            </p>
+            <form
+              id="buyerForm"
+              action="https://northbridge-capital.apps.grok.bot/api/buyers"
+              method="POST"
+              novalidate
+            >
+              <div class="hp" aria-hidden="true">
+                <label for="companyWebsite">Company website</label>
+                <input
+                  id="companyWebsite"
+                  name="company_website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="field">
+                <label for="name">Full name <span class="req">*</span></label>
+                <input id="name" name="name" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="company">Company (optional)</label>
+                <input id="company" name="company" autocomplete="organization" />
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input id="email" name="email" type="email" required autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="areas">Preferred neighbourhoods or ZIP codes <span class="req">*</span></label>
+                <input
+                  id="areas"
+                  name="areas"
+                  required
+                  placeholder="Tremont, 44113, or all of Cleveland"
+                />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="minPrice">Minimum price (USD)</label>
+                  <input id="minPrice" name="min_price" type="number" min="0" step="1000" />
+                </div>
+                <div class="field">
+                  <label for="maxPrice">Maximum price (USD) <span class="req">*</span></label>
+                  <input id="maxPrice" name="max_price" type="number" min="1" step="1000" required />
+                </div>
+              </div>
+              <fieldset>
+                <legend>Property types <span class="req">*</span></legend>
+                <div class="choices">
+                  <label class="checkbox-label"><input type="checkbox" name="property_type" value="single_family" /> Single-family</label>
+                  <label class="checkbox-label"><input type="checkbox" name="property_type" value="multifamily" /> Duplex or small multifamily</label>
+                  <label class="checkbox-label"><input type="checkbox" name="property_type" value="other" /> Other</label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Renovation level <span class="req">*</span></legend>
+                <div class="choices">
+                  <label class="checkbox-label"><input type="checkbox" name="rehab" value="light" /> Light or cosmetic</label>
+                  <label class="checkbox-label"><input type="checkbox" name="rehab" value="moderate" /> Moderate</label>
+                  <label class="checkbox-label"><input type="checkbox" name="rehab" value="heavy" /> Heavy renovation</label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Buying strategy (optional)</legend>
+                <div class="choices">
+                  <label class="checkbox-label"><input type="checkbox" name="strategy" value="flip" /> Fix and flip</label>
+                  <label class="checkbox-label"><input type="checkbox" name="strategy" value="rental" /> Buy and hold</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="notes">Notes (optional)</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Anything else we should know about what you buy..."
+                ></textarea>
+              </div>
+              <div class="field consent-field">
+                <label class="checkbox-label">
+                  <input id="consent" name="consent" type="checkbox" required />
+                  <span>
+                    I agree to receive emails from Northbridge Capital about matching investment
+                    properties. I can unsubscribe at any time by replying "UNSUBSCRIBE" to any email.
+                  </span>
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Join Buyer List</button>
+              <p id="status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Northbridge Capital</strong>
+          <br />
+          21 Winslow Crescent SW, Calgary, AB, Canada
+          <br />
+          Email: <a href="mailto:hayden@northbridgebuys.com">hayden@northbridgebuys.com</a>
+          <br />
+          Web: northbridgebuys.com
+          <br />
+          <a href="/buyers/">Investors: join our buyers list</a>
+        </div>
+        <div class="privacy-note">
+          <strong>Privacy:</strong> We use these details only to send you matching property
+          opportunities. We do not sell your personal contact details. Read the
+          <a href="/privacy/">privacy page</a> or email
+          <a href="mailto:hayden@northbridgebuys.com">hayden@northbridgebuys.com</a> to unsubscribe
+          or request deletion.
+        </div>
+      </div>
+    </footer>
+    <script src="/buyers/script.js" defer></script>
+  </body>
+</html>
