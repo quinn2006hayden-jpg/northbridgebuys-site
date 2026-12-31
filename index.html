@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sell Your House As-Is in Cleveland | Northbridge Capital</title>
+    <meta
+      name="description"
+      content="Cleveland, Ohio homeowners can request a straightforward, no-obligation as-is cash offer from Northbridge Capital."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta property="og:title" content="Northbridge Capital" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">Northbridge Capital</a>
+        <nav aria-label="Primary">
+          <a href="/#how-it-works">How It Works</a>
+          <a href="/#disclosure">Transparency</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/#offer-form" class="btn btn-sm">Request an Offer</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Cleveland Homeowners: Sell Your House As-Is Without Repairs or Agent Commissions</h1>
+            <p class="lead">
+              Northbridge Capital buys houses in Cleveland, Ohio for cash. If you own a home in
+              Cleveland and want a straightforward sale, share a few details about the property. We
+              will review the numbers and follow up with a clear, no-obligation conversation.
+            </p>
+            <ul class="key-points">
+              <li>No repairs, cleaning, or staging required</li>
+              <li>No listing fees or agent commissions</li>
+              <li>Flexible closing timeline through a licensed local title company</li>
+              <li>Clear written disclosure upfront, with no pressure to sign</li>
+            </ul>
+            <p class="honest-note">
+              <strong>Honest note:</strong> Selling for cash as-is typically nets less than listing a
+              move-in-ready home on the open market with an agent. It is best suited for Cleveland
+              owners who value speed, certainty, or avoiding repairs. Any offer we make may be below
+              market value.
+            </p>
+          </div>
+
+          <div class="form-card" id="offer-form">
+            <h2>Get a No-Obligation Offer</h2>
+            <p class="form-sub">
+              Tell us about your Cleveland-area property. We will review your details and follow up
+              by email.
+            </p>
+            <form
+              id="sellerLeadForm"
+              action="https://northbridge-capital.apps.grok.bot/api/leads"
+              method="POST"
+              novalidate
+            >
+              <div class="hp" aria-hidden="true">
+                <label for="companyWebsite">Company website</label>
+                <input
+                  id="companyWebsite"
+                  name="company_website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="field">
+                <label for="fullName">
+                  Full Name <span class="req">*</span>
+                </label>
+                <input
+                  id="fullName"
+                  name="name"
+                  type="text"
+                  required
+                  autocomplete="name"
+                  placeholder="Jane Doe"
+                />
+              </div>
+
+              <div class="field">
+                <label for="propertyAddress">
+                  Property Address <span class="req">*</span>
+                </label>
+                <input
+                  id="propertyAddress"
+                  name="property_address"
+                  type="text"
+                  required
+                  autocomplete="street-address"
+                  placeholder="123 Main St, Cleveland, OH 44113"
+                />
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="phone">
+                    Phone <span class="req">*</span>
+                  </label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    autocomplete="tel"
+                    placeholder="(216) 555-0148"
+                  />
+                </div>
+                <div class="field">
+                  <label for="email">
+                    Email <span class="req">*</span>
+                  </label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="timeline">
+                  Preferred Selling Timeline <span class="req">*</span>
+                </label>
+                <select id="timeline" name="timeline" required>
+                  <option value="">Select a timeline...</option>
+                  <option value="asap_30_days">As soon as possible (within 30 days)</option>
+                  <option value="1_to_3_months">1 to 3 months</option>
+                  <option value="3_to_6_months">3 to 6 months</option>
+                  <option value="exploring">Just exploring options</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="notes">Property Condition or Notes (optional)</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Anything helpful to know (repairs needed, tenants, preferred contact method)..."
+                ></textarea>
+              </div>
+
+              <div class="field consent-field">
+                <label class="checkbox-label">
+                  <input id="consent" name="consent" type="checkbox" required />
+                  <span>
+                    I expressly consent to Northbridge Capital contacting me by email, phone, or mail
+                    regarding my inquiry about this property. I understand I am under no obligation
+                    to sell and may withdraw consent at any time by replying "UNSUBSCRIBE"
+                    or "STOP".
+                  </span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Request My Offer
+              </button>
+              <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps" id="how-it-works">
+        <div class="container">
+          <h2>How the Process Works</h2>
+          <div class="step-grid">
+            <div class="step-card">
+              <div class="step-num">1</div>
+              <h3>Share Property Details</h3>
+              <p>Submit the short form above or email us directly with the property address and your timeline.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">2</div>
+              <h3>Review &amp; Walkthrough</h3>
+              <p>We review recent neighborhood sales, arrange a brief walkthrough or inspection, and confirm repair scope.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">3</div>
+              <h3>Clear Written Offer</h3>
+              <p>We provide a written offer along with all required disclosures. Take your time or have your attorney review it.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">4</div>
+              <h3>Close at a Title Company</h3>
+              <p>If you accept, a licensed local title company or closing attorney handles title, payoffs, and closing on your schedule.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="disclosure" id="disclosure">
+        <div class="container">
+          <div class="disclosure-box">
+            <h2>How We Operate (Wholesaler Disclosure)</h2>
+            <p>
+              <strong>Northbridge Capital</strong> is a real estate investment and wholesaling
+              business acting as a principal for its own account. We are not a licensed real estate
+              brokerage, and we do not represent you as an agent.
+            </p>
+            <p>
+              We may purchase your property directly, or we may enter into a purchase contract with
+              the intent to assign our contract interest to another cash buyer or investor for a fee.
+              Any offer we make may be below market value.
+            </p>
+            <p>
+              Before any binding contract, you will receive a separate signed disclosure explaining
+              our role and your rights, including the mandatory disclosure under Ohio Revised Code
+              &sect; 5301.95 for Ohio residential properties. You are always encouraged to consult an
+              independent attorney or advisor before signing any contract.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Northbridge Capital</strong>
+          <br />
+          21 Winslow Crescent SW, Calgary, AB, Canada
+          <br />
+          Email: <a href="mailto:hayden@northbridgebuys.com">hayden@northbridgebuys.com</a>
+          <br />
+          Web: northbridgebuys.com
+        </div>
+        <div class="privacy-note">
+          <strong>Privacy:</strong> We use the information you submit to evaluate your property and
+          respond to your inquiry. We do not sell your personal contact details. Read the
+          <a href="/privacy/">privacy page</a> or email
+          <a href="mailto:hayden@northbridgebuys.com">hayden@northbridgebuys.com</a> to request
+          deletion or unsubscribe.
+        </div>
+      </div>
+    </footer>
+    <script src="/script.js" defer></script>
+  </body>
+</html>
